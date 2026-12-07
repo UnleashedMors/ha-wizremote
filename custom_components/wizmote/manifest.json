@@ -1,0 +1,11 @@
+{
+  "domain": "wizmote",
+  "name": "WizMote Receiver",
+  "codeowners": ["@UnleashedMors"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/UnleashedMors/ha-wizmote",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/UnleashedMors/ha-wizmote/issues",
+  "version": "1.0.0"
+}
